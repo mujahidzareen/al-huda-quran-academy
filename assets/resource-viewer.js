@@ -50,7 +50,7 @@
    if(!/^[a-f0-9]{24}$/.test(key||''))throw Error('Choose a resource from the library to open it here.');
    const preview=window.fccPreview?.key===key?window.fccPreview:null;
    resource=preview?.record||await fullRecord();
-   title.textContent=resource.title;document.title=`${resource.title} | Al-Huda Resource Reader`;info.textContent=resource.fast?.kind==='pdf'?('Reading copy · '+resource.fast.pages+' pages'):`${resource.mime==='application/pdf'?'PDF learning copy':resource.mime.startsWith('video/')?'Video':'Image'} · ${size(resource.bytes)}`;download.hidden=false;download.href='?file='+key+'&download=1';download.textContent='Download file';open.hidden=true;
+   title.textContent=resource.title;document.title=`${resource.title} | AL-HUDA QURAN ACADEMY Resource Reader`;info.textContent=resource.fast?.kind==='pdf'?('Reading copy · '+resource.fast.pages+' pages'):`${resource.mime==='application/pdf'?'PDF learning copy':resource.mime.startsWith('video/')?'Video':'Image'} · ${size(resource.bytes)}`;download.hidden=false;download.href='?file='+key+'&download=1';download.textContent='Download file';open.hidden=true;
    const support=root.querySelector('[data-reader-support]');
    if(support)support.hidden=resource.mime!=='application/pdf';
    message.textContent='Opening your resource…';

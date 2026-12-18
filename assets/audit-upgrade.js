@@ -47,7 +47,7 @@
   try{preset('timezone',Intl.DateTimeFormat().resolvedOptions().timeZone);}catch{}
   fields.disabled=false;
   const whatsapp=form.closest('.audit-enquiry-layout')?.querySelector('a[data-whatsapp]');
-  connection.textContent='Send your enquiry to Al-Huda Quran Academy admissions via WhatsApp.';
+  connection.textContent='Send your enquiry to AL-HUDA QURAN ACADEMY admissions via WhatsApp.';
   submit.textContent='Send';
   note.textContent='Send opens WhatsApp with your details filled in. Review the message and tap Send in WhatsApp to finish.';
   note.id='send-instructions-'+kind;
@@ -64,7 +64,7 @@
    const labels={name:'Name',phone:'Phone',programme:'Programme',country:'Country',level:'Age or grade',email:'Email',message:'Message',timezone:'Time zone',availability:'Preferred time',referral:'Referral code'};
    values.programme=form.elements.programme.selectedOptions[0]?.textContent;
    const lines=[kind==='contact'?'Contact enquiry':'Free demo request'];
-   lines.push('Al-Huda Quran Academy');
+   lines.push('AL-HUDA QURAN ACADEMY');
    const courseNames={"noorani-qaida": "Noorani Qaida", "quran-reading": "Quran Nazra", "tajweed": "Tajweed & Makharij", "quran-translation": "Quran Translation", "hifz": "Hifz-ul-Quran", "quran-tafsir": "Quran Tafsir", "islamic-studies": "Islamic Studies"};
    if(Object.hasOwn(courseNames,course))lines.push('Course: '+courseNames[course]);
    for(const [name,label] of Object.entries(labels)){
