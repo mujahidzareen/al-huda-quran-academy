@@ -1,0 +1,12 @@
+body.alhuda .brand-face,body.alhuda .academy-logo{overflow:hidden;background:#fbf8f3;isolation:isolate}
+body.alhuda .brand .brand-face img,body.alhuda .brand .academy-logo img{display:block;object-fit:cover;width:100%;height:100%;transform:scale(1.16);border:0;border-radius:0;box-shadow:none}
+body.alhuda .footer-brand .brand .academy-logo{display:block;flex:none;width:52px;height:52px;border-radius:14px}
+body.alhuda .site-header .brand>span:last-child,body.alhuda .footer-brand .brand>span:last-child{font-size:15px;line-height:1.12;letter-spacing:-.025em}
+body.alhuda .brand .brand-accent{display:block}
+body.alhuda .site-header .brand small{font-size:9px;margin-top:4px;letter-spacing:.095em}
+@media(min-width:1100px) and (max-width:1260px){
+ body.alhuda .site-header .nav{gap:14px}
+ body.alhuda .site-header .nav-links{gap:clamp(10px,1vw,15px)}
+ body.alhuda .site-header .nav-links>a,body.alhuda .site-header .nav-links>details>summary{font-size:13px}
+}
+@media(max-width:600px){.studio-site.alhuda .site-header .brand>span:last-child{font-size:14px}}
