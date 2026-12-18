@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mujahidzareen.github.io/al-huda-quran-academy/sitemap.xml
